@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Counter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Interactive Counter</h1>
+    <label id="countLabel">0</label>
+
+    <div id="controls">
+        <label for="step">Step Size:</label>
+        <select id="step">
+            <option value="1">1</option>
+            <option value="5">5</option>
+            <option value="10">10</option>
+        </select>
+    </div>
+
+    <div id="btnContainer">
+        <button id="decreaseBtn" class="buttons">Decrease</button>
+        <button id="resetBtn" class="buttons">Reset</button>
+        <button id="increaseBtn" class="buttons">Increase</button>
+    </div>
+
+    <p class="hint">Keyboard: ↑ = Increase | ↓ = Decrease | Space = Reset</p>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+body {
+    background: #1e1e2f;
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+#countLabel {
+    display: block;
+    font-size: 8em;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+#controls {
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+select {
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+#btnContainer {
+    margin-top: 20px;
+}
+
+.buttons {
+    padding: 10px 20px;
+    font-size: 1.5em;
+    color: white;
+    background-color: #4a89e7;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    margin: 5px;
+    transition: background-color 0.25s;
+}
+
+.buttons:hover {
+    background-color: #2e65c2;
+}
+
+.hint {
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #bbb;
+}
